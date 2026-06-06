@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebook and output artifacts
+outputs/sample_images/*
+outputs/processed_images/*
+outputs/reports/*
+!outputs/sample_images/.gitkeep
+!outputs/processed_images/.gitkeep
+!outputs/reports/.gitkeep
+
+# OS files
+Thumbs.db
+.DS_Store

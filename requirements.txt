@@ -1,0 +1,16 @@
+numpy
+opencv-python-headless
+matplotlib
+pandas
+scikit-image
+scikit-learn
+pillow
+jupyter
+notebook
+
+# Optional future AI packages
+# torch
+# torchvision
+# ultralytics
+# tensorflow
+# segmentation-models-pytorch
